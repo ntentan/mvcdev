@@ -1,0 +1,20 @@
+{
+    "name": "ntentan/mvc-dev",
+    "description": "Contains tools to make writing tests easy for ntentan mvc apps.",
+    "type": "library",
+    "require": {
+        "phpunit/phpunit": "^12"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "ntentan\\mvcdev\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "James Ekow Abaka Ainooson",
+            "email": "jainooson@gmail.com"
+        }
+    ]
+}
